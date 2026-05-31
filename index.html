@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PS Technologies Inc — Mobile app development and web application deployment services.">
+  <title>PS Technologies Inc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --border: #e2e8f0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 3rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .logo-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+      border-radius: 14px;
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.125rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .tagline {
+      font-size: 1.0625rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    main section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+
+    h2 {
+      font-size: 1.125rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-card {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .contact-label {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .contact-value {
+      font-size: 1rem;
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding-top: 1rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="logo-mark" aria-hidden="true">PS</div>
+      <h1>PS TECHNOLOGIES INC</h1>
+      <p class="tagline">Building mobile and web experiences</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>About Us</h2>
+        <p>
+          PS Technologies Inc is a software organization focused on mobile application
+          development and the deployment of modern web applications. We design, build,
+          and deliver reliable digital products for businesses and end users.
+        </p>
+        <p>
+          Our work spans native and cross-platform mobile apps, as well as scalable
+          web applications deployed to production environments with performance,
+          security, and maintainability in mind.
+        </p>
+      </section>
+
+      <section>
+        <h2>What We Do</h2>
+        <p>
+          <strong>Mobile App Development</strong> — We create intuitive, high-quality
+          mobile applications for iOS and other platforms, from concept through launch
+          and ongoing support.
+        </p>
+        <p>
+          <strong>Web App Deployment</strong> — We develop and deploy responsive web
+          applications using modern frameworks and cloud infrastructure, ensuring
+          smooth performance and a great user experience.
+        </p>
+      </section>
+
+      <section class="contact-card">
+        <h2>Contact</h2>
+        <div class="contact-row">
+          <span class="contact-label">Email</span>
+          <a class="contact-value" href="mailto:support@pstechnologiesinc.com">
+            support@pstechnologiesinc.com
+          </a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Owner</span>
+          <span class="contact-value">Shantanu Chaudhary</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 PS Technologies Inc. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
