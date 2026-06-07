@@ -16,7 +16,7 @@
     }
 
     :root {
-      --bg: #f8fafc;
+      --bg: #b3cee0;
       --surface: #ffffff;
       --text: #0f172a;
       --text-muted: #64748b;
@@ -146,6 +146,27 @@
       font-size: 0.875rem;
       color: var(--text-muted);
     }
+
+    .privacy-btn {
+      display: inline-block;
+      margin-bottom: 1.25rem;
+      padding: 0.625rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      text-decoration: none;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .privacy-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
@@ -201,6 +222,7 @@
     </main>
 
     <footer>
+      <a class="privacy-btn" href="/chefcoach-privacy-policy">Privacy Policy</a>
       <p>&copy; 2026 PS Technologies Inc. All rights reserved.</p>
     </footer>
   </div>
